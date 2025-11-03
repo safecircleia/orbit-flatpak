@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <metadata_license>MIT</metadata_license>
+  <project_license>MPL-2.0</project_license>
+  <id>app.orbit_browser.orbit</id>
+  <name>Orbit</name>
+  <summary>Stay focused, browse faster</summary>
+  <developer id="app.orbit_browser.orbit">
+    <name>SafeCircle</name>
+  </developer>
+  <replaces>
+    <id>io.github.orbit_browser.orbit</id>
+  </replaces>
+  <description>
+    <p>Orbit is the best way to browse the web. Beautifully designed, privacy-focused, and packed with features. We care about your experience, not your data.</p>
+  </description>
+  <url type="homepage">https://safecircle.tech/orbit</url>
+  <url type="bugtracker">https://github.com/safecircleia/orbit/issues</url>
+  <url type="help">https://safecircle.tech/contact</url>
+  <url type="faq">https://safecircle.tech/orbit</url>
+  <url type="donation">https://safecircle.tech/donate</url>
+  <url type="contact">https://safecircle.tech/contact</url>
+  <url type="vcs-browser">https://github.com/safecircleia</url>
+  <url type="contribute">https://safecircle.tech/open-source</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#d9d9d9</color>
+    <color type="primary" scheme_preference="dark">#f5f5f5</color>
+  </branding>
+  <!-- <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/zen-browser/www/refs/heads/main/src/assets/browser.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/zen-browser/www/refs/heads/main/src/assets/browser-splitview.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/zen-browser/www/refs/heads/main/src/assets/browser-compactmode.png</image>
+    </screenshot>
+  </screenshots> -->
+  <content_rating type="oars-1.1"/>
+  <launchable type="desktop-id">app.orbit_browser.orbit.desktop</launchable>
+  <requires>
+    <display_length compare="ge">450</display_length>
+  </requires>
+  <recommends>
+    <internet>always</internet>
+  </recommends>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="0.0.1b" date="2025-11-03T10:16:38.325Z">
+      <url type="details">https://safecircle.tech/post/releases/orbit-0.0.1b</url>
+    </release>
+  </releases>
+</component>

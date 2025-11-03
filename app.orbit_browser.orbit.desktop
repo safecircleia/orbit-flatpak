@@ -1,10 +1,10 @@
 [Desktop Entry]
-Name=Zen Browser
+Name=Orbit Browser
 Exec=launch-script.sh %u
-Icon=app.zen_browser.zen
+Icon=app.orbit_browser.orbit
 Type=Application
 MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;application/x-xpinstall;application/pdf;application/json;
-StartupWMClass=zen
+StartupWMClass=orbit
 Categories=Network;WebBrowser;
 StartupNotify=true
 Terminal=false
