@@ -1,0 +1,14 @@
+when:
+  - event: pull_request
+  - event: push
+    branch: main
+
+steps:
+  - name: validate
+    image: debian:trixie
+    commands:
+      - "apt-get update -qq && apt-get install -y -qq desktop-file-utils appstream python3"
+      - "desktop-file-validate app.orbit_browser.orbit.desktop"
+      - "appstreamcli validate --no-net app.orbit_browser.orbit.metainfo.xml"
+      - "python3 -m json.tool policies.json > /dev/null"
+      - "sh -n launch-script.sh"
